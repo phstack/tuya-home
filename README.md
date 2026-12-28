@@ -83,7 +83,7 @@ histórico por essa via). Períodos em que o painel não estava rodando aparecem
 ## 🚀 Subir com Docker (recomendado)
 
 ```bash
-git clone https://github.com/pauloswear/tuya-home.git
+git clone https://github.com/phstack/tuya-home.git
 cd tuya-home
 cp .env.example .env     # preencha as credenciais (veja abaixo)
 docker compose up -d
